@@ -15,7 +15,7 @@ My work connects physical acoustics, real-time systems, and human perception. Th
   <img src="{{ '/assets/img/research-arae.jpg' | relative_url }}" alt="A listener using ARAE on an iPhone in a studio, the ARAE mobile interface, and the reconstructed room model with simulated sound reflection paths">
   <p>ARAE (Augmented Reality Room Acoustic Estimator) is a room-aware rendering framework that makes mobile virtual sound adapt to the listener's immediate physical surroundings. The system combines object-based game audio, real-time 3D environment analysis, and dynamic room-acoustic modeling under the latency and compute constraints of mobile auditory augmented reality.</p>
   <p class="research-tags">Room acoustics · LiDAR · Real-time DSP · 6DoF audio</p>
-  <p class="selected-output"><strong>Selected outputs:</strong> “ARAE-Loop: An Environment-Adaptive System for 6DoF Auditory Augmented Reality,” IEEE VR 2027, to appear. “An approach to real-time late reverberation generation for six-degrees-of-freedom Auditory Augmented Reality,” 189th Meeting of the Acoustical Society of America, 2025. Invited talk.</p>
+  <p class="selected-output"><strong>Selected output:</strong> “ARAE-Loop: An Environment-Adaptive System for 6DoF Auditory Augmented Reality,” IEEE VR 2027, to appear.</p>
 </section>
 
 <section class="research-section" id="heritage" data-index="02">
@@ -26,7 +26,7 @@ My work connects physical acoustics, real-time systems, and human perception. Th
   </div>
   <p>I developed an end-to-end workflow from on-site high-order ambisonic capture to post-processing and real-time rendering in VR. The resulting 6DoF environments allow listeners to move through reconstructed heritage spaces with spatial realism and presence.</p>
   <p class="research-tags">Ambisonics · VR · Field recording · Heritage</p>
-  <p class="selected-output"><strong>Selected outputs:</strong> “Caeli: From Sparse Acoustic Measurements to Interactive Aural Heritage,” SA4ME Workshop, IEEE VR 2027, to appear. “Virtual Reconstruction of Historical Heritage: A 6DoF Immersive Audio-Visual Reproduction of Magoksa Temple,” IEEE I3DA, 2025.</p>
+  <p class="selected-output"><strong>Selected output:</strong> “Caeli: From Sparse Acoustic Measurements to Interactive Aural Heritage,” SA4ME Workshop, IEEE VR 2027, to appear.</p>
 </section>
 
 <section class="research-section" id="binaural" data-index="03">
