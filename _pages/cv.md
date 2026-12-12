@@ -36,6 +36,7 @@ description: Education, experience, awards, and technical practice.
 <section class="cv-section">
   <h2>Awards</h2>
   <div class="cv-entry"><time>2026</time><div><strong>Best Student Paper Award</strong><br>Audio Engineering Society 161st Convention</div></div>
+  <div class="cv-entry"><time>2026</time><div><strong>Best Student Presentation Award</strong><br>2026 Autumn Meeting of the Acoustical Society of Japan (ASJ)</div></div>
   <div class="cv-entry"><time>2026</time><div><strong>Kim Young-han Global Leader Scholarship</strong><br>Korea Advanced Institute of Science and Technology (KAIST)</div></div>
   <div class="cv-entry"><time>2024</time><div><strong>Outstanding Presentation Award</strong><br>2024 Fall Meeting of the Acoustical Society of Korea</div></div>
   <div class="cv-entry"><time>2023</time><div><strong>Early Career Presentation Award in Computational Acoustics</strong><br>185th Meeting of the Acoustical Society of America</div></div>
