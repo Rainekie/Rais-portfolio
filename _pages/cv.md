@@ -7,7 +7,7 @@ nav_order: 3
 description: Education, experience, awards, and technical practice.
 ---
 
-<p class="cv-download"><a class="btn btn-outline-primary" href="{{ '/assets/pdf/rai-sato-cv.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i>&nbsp; Download full CV</a> <span>Updated July 2026</span></p>
+<p class="cv-download"><a class="btn btn-outline-primary" href="{{ '/assets/pdf/rai-sato-cv.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i>&nbsp; Download full CV</a> <span>Updated December 2026</span></p>
 
 <section class="cv-section">
   <h2>Experience</h2>
