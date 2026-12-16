@@ -22,7 +22,7 @@ My work connects physical acoustics, real-time systems, and human perception. Th
   <p class="research-meta">2023—Present · Aural heritage</p>
   <h2>Explorable soundscapes for cultural memory</h2>
   <div class="research-video">
-    <iframe src="https://www.youtube-nocookie.com/embed/i4z-_W1xdro" title="6DoF immersive audio-visual reproduction of Magoksa Temple" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe src="https://www.youtube-nocookie.com/embed/VU2k_bWb6Lw" title="Caeli demo video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   </div>
   <p>I developed an end-to-end workflow from on-site high-order ambisonic capture to post-processing and real-time rendering in VR. The resulting 6DoF environments allow listeners to move through reconstructed heritage spaces with spatial realism and presence.</p>
   <p class="research-tags">Ambisonics · VR · Field recording · Heritage</p>
