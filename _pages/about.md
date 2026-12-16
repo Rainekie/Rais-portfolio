@@ -23,10 +23,10 @@ My research focuses on perceptually convincing spatial audio for immersive and a
 ### Research interests
 
 <div class="interest-grid">
-  <a data-index="01" href="{{ '/research/#aar' | relative_url }}"><strong>Room-aware audio</strong><span>Real-time virtual acoustics for auditory augmented reality</span></a>
-  <a data-index="02" href="{{ '/research/#heritage' | relative_url }}"><strong>Aural heritage</strong><span>Navigable 6DoF reconstructions of cultural soundscapes</span></a>
-  <a data-index="03" href="{{ '/research/#binaural' | relative_url }}"><strong>Binaural perception</strong><span>Listener preference and perceptual evaluation</span></a>
-  <a data-index="04" href="{{ '/research/#automotive' | relative_url }}"><strong>In-vehicle acoustics</strong><span>Adaptive sound fields for mobility environments</span></a>
+  <a data-index="01" href="{{ '/research/#aar' | relative_url }}"><strong>ARAE</strong><span>Real-time virtual acoustics for auditory augmented reality</span></a>
+  <a data-index="02" href="{{ '/research/#heritage' | relative_url }}"><strong>Aural heritage</strong><span>Heritage sites to walk through and listen to, with Caeli</span></a>
+  <a data-index="03" href="{{ '/research/#binaural' | relative_url }}"><strong>Listener evaluation</strong><span>How listeners judge immersive audio</span></a>
+  <a data-index="04" href="{{ '/research/#automotive' | relative_url }}"><strong>In-vehicle acoustics</strong><span>Adaptive sound fields for next-generation vehicles</span></a>
 </div>
 
 Recent work includes a 2026 article in _npj Acoustics_ on regional differences in listener preferences for head-tracked binaural audio. See the [research overview]({{ '/research/' | relative_url }}), [publications]({{ '/publications/' | relative_url }}), or [download my CV]({{ '/assets/pdf/rai-sato-cv.pdf' | relative_url }}).
