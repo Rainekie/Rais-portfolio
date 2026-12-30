@@ -12,7 +12,6 @@ My work connects physical acoustics, real-time systems, and human perception: me
 <section class="research-section" id="aar" data-index="01">
   <p class="research-meta">2020—Present · Auditory augmented reality</p>
   <h2>ARAE: Real-time virtual acoustics for AAR</h2>
-  <img src="{{ '/assets/img/research-arae.jpg' | relative_url }}" alt="A listener using ARAE on an iPhone in a studio, the ARAE mobile interface, and the reconstructed room model with simulated sound reflection paths">
   <div class="research-video">
     <iframe src="https://www.youtube-nocookie.com/embed/fh6u1okpwWs" title="ARAE-Loop demo video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   </div>
