@@ -13,6 +13,9 @@ My work connects physical acoustics, real-time systems, and human perception: me
   <p class="research-meta">2020—Present · Auditory augmented reality</p>
   <h2>ARAE: Real-time virtual acoustics for AAR</h2>
   <img src="{{ '/assets/img/research-arae.jpg' | relative_url }}" alt="A listener using ARAE on an iPhone in a studio, the ARAE mobile interface, and the reconstructed room model with simulated sound reflection paths">
+  <div class="research-video">
+    <iframe src="https://www.youtube-nocookie.com/embed/fh6u1okpwWs" title="ARAE-Loop demo video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
   <p>ARAE (Augmented Reality Room Acoustic Estimator) keeps virtual sound sources in auditory augmented reality acoustically consistent with the room the listener is in, as sources and listeners move. On a consumer mobile device, it captures the room geometry with LiDAR, estimates material absorption from camera images, adds a short in-situ acoustic observation, and renders pose-dependent early reflections and late reverberation in real time in six degrees of freedom. It needs neither pre-measured room impulse responses nor a room-specific acoustic model prepared in advance. Compared with dummy-head measurements in four rooms, the rendered responses reproduced the direction of every evaluated change between source–listener configurations, although some differences remained in their magnitudes.</p>
   <p class="research-tags">Room acoustics · LiDAR · Real-time rendering · 6DoF audio · Mobile AR</p>
   <p class="selected-output"><strong>Selected output:</strong> “ARAE-Loop: An Environment-Adaptive System for 6DoF Auditory Augmented Reality,” IEEE VR 2027, to appear.</p>
